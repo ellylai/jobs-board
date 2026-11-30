@@ -63,7 +63,7 @@
     "location": "California",
     "url": "https://psychandneuro.duke.edu/opportunity/lab-coordinator-position-uc-davis-cognition-context-lab",
     "posted_date": "",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -325,21 +325,6 @@
     "source": "indeed"
   },
   {
-    "id": "22fd1c4bac1e522bf275cf9798285582166624b3c9f4ec09571aa85e2f144a5e",
-    "title": "Clinical Application Specialist – Anesthesia & Respiratory Care",
-    "company": "GE HEALTHCARE",
-    "location": "Remote",
-    "url": "https://careers.gehealthcare.com/fr/fr/job/GEVGHLGLOBALR4046473EXTERNALFRFR/Clinical-Application-Specialist-Anesthesia-Respiratory-Care?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-01",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Clinical"
-    ],
-    "source": "indeed"
-  },
-  {
     "id": "d6bf43e1f595c92f26f3d1b5459bd86d8f24d2c3c2ea389085caf0a8a1b9bd8c",
     "title": "Clinical Intern",
     "company": "Transformations Care Network",
@@ -352,22 +337,6 @@
       "Internship",
       "Clinical",
       "Counseling",
-      "Behavioral"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "fdb17920ac7ca447732336db2d398bf37bbcad1df0feb14803787efca7da447a",
-    "title": "Psychology & Child Development Intern",
-    "company": "TBD Investors",
-    "location": "Remote",
-    "url": "https://careers.utpb.edu/jobs/tbd-investors-psychology-child-development-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-01",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Clinical",
       "Behavioral"
     ],
     "source": "indeed"
@@ -389,88 +358,13 @@
     "source": "indeed"
   },
   {
-    "id": "2f2da8f668232de98d6cda7d19e733fbe9cf14d5d47cbe6333ac9dfe5db4b749",
-    "title": "Clinical Outcomes Specialist - Surgical Urology & Orthopedics",
-    "company": "MD Anderson",
-    "location": "Houston, TX",
-    "url": "https://jobs.mdanderson.org/search/jobdetails/clinical-outcomes-specialist---surgical-urology--orthopedics/51c3a6df-68c1-40c3-ae0e-899930aac687?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-01",
-    "active": false,
-    "tags": [
-      "Full-Time",
-      "Clinical"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "0d66ad9732dbf61a139421b87f50c0feb199aa21452a168f652436b78becf267",
-    "title": "RN / LVN Regional Clinical Liaison",
-    "company": "Skilled Wound Care",
-    "location": "Orange, CA",
-    "url": "https://www.linkedin.com/jobs/view/rn-lvn-regional-clinical-liaison-at-skilled-wound-care-4473920067?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-01",
-    "active": false,
-    "tags": [
-      "Clinical"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "af0b2c0bf769e0906b22bf03ff2236f94d30c8a5337d3e6336881ff8bd8806dd",
-    "title": "RN, Physician Practice Clinical Coordinator - Urology (SE)",
-    "company": "Memorial Hermann Health System",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/rn-physician-practice-clinical-coordinator-urology-se-at-memorial-hermann-health-system-4472637277?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-01",
-    "active": false,
-    "tags": [
-      "Research",
-      "Clinical"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "ff7ee4489782690b76d8ef83862a1eb7129ee8519b4b3c94570440c5d91a61fc",
-    "title": "Research Assistant",
-    "company": "Child Health and Human Development Project at the University of Rochester (NY)",
-    "location": "New York",
-    "url": "https://psychologyjobsinternships.wordpress.com/2026/10/01/research-assistant-for-child-health-and-human-development-project-at-the-university-of-rochester-ny/",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Full-Time",
-      "Cognitive",
-      "Developmental"
-    ],
-    "source": "wordpress_psych"
-  },
-  {
-    "id": "47f917256fdbe91cc28ef1ce27f5f375e107785c03426900473872d7141c488c",
-    "title": "Research Associate",
-    "company": "Dialectical Behavioral Therapy for Adolescents Program at Albert Einstein College of Medicine (NY)",
-    "location": "New York",
-    "url": "https://psychologyjobsinternships.wordpress.com/2026/10/01/research-associate-for-the-dialectical-behavioral-therapy-for-adolescents-program-at-albert-einstein-college-of-medicine-ny/",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Full-Time",
-      "Clinical"
-    ],
-    "source": "wordpress_psych"
-  },
-  {
     "id": "1878ae9262fea5960ebedbdb4ebf6887bdd3e7988cea73cbad2fe70641c43e66",
     "title": "Research Assistant in the Laboratory for Healthy Social-Emotional Development",
     "company": "the University of Texas at Dallas",
     "location": "Dallas",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Research%20Assistant%20in%20the%20Laboratory%20for%20Healthy%20Social.pdf",
     "posted_date": "2026-10-08",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -532,7 +426,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/10/13/case-manager-for-jewish-association-serving-the-aging-adult-protective-services-ny/",
     "posted_date": "2026-10-13",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -549,7 +443,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/10/13/research-lab-technician-for-the-learning-development-and-rehabilitation-lab-at-the-university-of-southern-california-ca/",
     "posted_date": "2026-10-13",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Part-Time",
@@ -594,7 +488,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Clinical%20Research%20Coordinator%20Position_R01_LOC_2026.docx.pdf",
     "posted_date": "2026-10-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -609,7 +503,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Clinical%20Research%20Coordinator%20Position_R01_FC_2026.docx.pdf",
     "posted_date": "2026-10-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -624,7 +518,7 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Staff%20Research%20Associate%20at%20UCLA.pdf",
     "posted_date": "2026-11-17",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -715,7 +609,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/06/summer-internship-program-with-the-developmental-moral-psychology-lab-at-cornell-university-ny/",
     "posted_date": "2026-11-06",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship",
@@ -731,7 +625,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/ISMMS%20Project%20Coordinator%2C%20Center%20for%20Computational%20Psychiatry.pdf",
     "posted_date": "2026-11-04",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -745,8 +639,8 @@
     "company": "Gustie Alumni and Friends",
     "location": "Remote",
     "url": "https://career.gustavus.edu/jobs/gustie-alumni-and-friends-remote-non-clinical-psychology-internships-psychology-com/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-11-29",
-    "scraped_date": "2026-11-29",
+    "posted_date": "2026-11-30",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship",
@@ -778,7 +672,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/07/project-coordinator-for-the-center-for-computational-psychiatry-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-07",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -835,21 +729,6 @@
     "source": "indeed"
   },
   {
-    "id": "fbac66039f576d01acf1d1a6265915485d18e04a0d41736182264faf5d89ee55",
-    "title": "Behavioral Health Specialist",
-    "company": "Newport Healthcare (WA)",
-    "location": "California",
-    "url": "https://psychologyjobsinternships.wordpress.com/2026/10/01/behavioral-health-specialist-for-newport-healthcare-wa/",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-18",
-    "active": false,
-    "tags": [
-      "Full-Time",
-      "Clinical"
-    ],
-    "source": "wordpress_psych"
-  },
-  {
     "id": "d72b494f4247a3d20f07bc4d40c34508b2c18a67ddc43c2e7db507ec35668b5a",
     "title": "Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate)",
     "company": "Molina Healthcare, Inc.",
@@ -870,7 +749,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/clinical-research-coordinator-for-the-center-of-excellence-in-eating-and-weight-disorders-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -885,7 +764,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/behavioral-health-specialist-for-newport-healthcare-at-shingle-springs-ca/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -944,7 +823,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -975,7 +854,7 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf",
     "posted_date": "2026-11-25",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",

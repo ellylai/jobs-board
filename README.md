@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2026-11-29 16:43 UTC_
+_Last updated: 2026-11-30 20:49 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -16,29 +16,22 @@ Every listing is auto-filtered on two axes:
 ## Open roles
 
 <details>
-<summary><strong>🏛️ Architecture</strong> — 22 open role(s)</summary>
+<summary><strong>🏛️ Architecture</strong> — 15 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
+| CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
 | Rapt Studio | Designer (interior design/architecture) | San Francisco, USA | Nov 23 | Full-Time, Architect, Designer, Interior architect, Interior design | [Apply](https://www.dezeenjobs.com/job/rapt-studio-designer-interior-design-architecture-1133823/) |
 | Rapt Studio | Job captain (interior design/architecture) | San Francisco, USA | Nov 23 | Full-Time, Designer | [Apply](https://www.dezeenjobs.com/job/rapt-studio-job-captain-interior-design-architecture-1133821/) |
 | Rapt Studio | Project designer (interior design/architecture) | San Francisco, USA | Nov 23 | Full-Time, Interior design, Interior designer | [Apply](https://www.dezeenjobs.com/job/rapt-studio-project-designer-interior-design-architecture-1133818/) |
 | KPF | Environmental Performance Intern (Project Design Focus) | New York | Nov 19 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122) |
 | KPF | Environmental Performance Intern (Embodied Carbon Focus) | New York | Nov 19 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123) |
 | KPF | Environmental Performance Intern (Computation & AI Development Focus) | New York | Nov 19 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124) |
-| HKS | Job Captain - Health | Dallas | Nov 2 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753) |
 | Perkins&Will | Spring 2027 Internship | San Francisco, CA | Nov 2 | Internship | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9) |
-| KPF | Architectural Intern (Interiors) | New York | Oct 30 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075) |
-| HKS | Job Captain - Commercial Interiors | Seattle | Oct 30 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783) |
-| KPF | Computational Urban Designer Intern | New York | Oct 30 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112) |
-| HKS | Designer, _MADE | Los Angeles | Oct 30 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796) |
-| DLR Group | Talent Acquisition Intern | Denver, Colorado, United States; Minneapolis, Minnesota, United States; Seattle, Washington, United States | Oct 26 | Internship | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5463666008) |
+| KPF | Architectural Intern (Interiors) | New York | Oct 31 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075) |
+| KPF | Computational Urban Designer Intern | New York | Oct 31 | Internship | [Apply](https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112) |
 | DLR Group | Plumbing Designer | Los Angeles, California, United States | Oct 9 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008) |
-| DLR Group | Audiovisual Systems Design Intern \| Summer 2027 | Cleveland, Ohio, United States; Los Angeles, California, United States; Seattle, Washington, United States | Oct 1 | Internship, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008) |
-| DLR Group | Landscape Architecture Intern \| Summer 2027 | Dallas, Texas, United States; Los Angeles, California, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States | Oct 1 | Internship, Revit, Rhino, AutoCAD, SketchUp | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5441426008) |
-| DLR Group | Theater Planning Intern \| Summer 2027 | Los Angeles, California, United States | Oct 1 | Internship, Revit, AutoCAD | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5441685008) |
-| DLR Group | Electrical Engineering Intern \| Summer 2027 | Los Angeles, California, United States | Oct 1 | Internship, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008) |
+| DLR Group | Service Desk Analyst, Entry-Level | Seattle, Washington, United States | Oct 6 | Full-Time | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5444635008) |
 | NBBJ | Interior Designer - Corporate Commercial and Healthcare Practice | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/o5N0zfwb) |
 | NBBJ | Interior Designer - Corporate, Commercial Practice | Los Angeles, California | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oaHQAfw1) |
 | NBBJ | Interior Designer - Healthcare Practice | Seattle, Washington Portland, Oregon | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oJ0XAfw0) |
@@ -46,11 +39,11 @@ Every listing is auto-filtered on two axes:
 </details>
 
 <details>
-<summary><strong>🧠 Psychology</strong> — 31 open role(s)</summary>
+<summary><strong>🧠 Psychology</strong> — 29 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 Gustie Alumni and Friends | Remote, Non-Clinical Psychology Internships - Psychology.com | Remote | Nov 29 | Internship, Clinical, Counseling | [Apply](https://career.gustavus.edu/jobs/gustie-alumni-and-friends-remote-non-clinical-psychology-internships-psychology-com/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 Gustie Alumni and Friends | Remote, Non-Clinical Psychology Internships - Psychology.com | Remote | Nov 30 | Internship, Clinical, Counseling | [Apply](https://career.gustavus.edu/jobs/gustie-alumni-and-friends-remote-non-clinical-psychology-internships-psychology-com/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Loma Linda University | Research Assistant in the Biobehavioral Effects of Adversity, Trauma, and Stress (BEATS) Lab | California | Nov 25 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Seaver Autism Center | New York City | Nov 23 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf) |
 | Center of Excellence in Eating and Weight Disorders at the Icahn School of Medicine at Mount Sinai (NY) | Clinical Research Coordinator | New York | Nov 19 | Full-Time, Clinical | [Apply](https://psychologyjobsinternships.wordpress.com/2026/11/19/clinical-research-coordinator-for-the-center-of-excellence-in-eating-and-weight-disorders-at-the-icahn-school-of-medicine-at-mount-sinai-ny/) |
@@ -64,8 +57,6 @@ Every listing is auto-filtered on two axes:
 | Jewish Association Serving the Aging Adult Protective Services (NY) | Case Manager | New York | Oct 13 | Full-Time, Clinical, Cultural, Social | [Apply](https://psychologyjobsinternships.wordpress.com/2026/10/13/case-manager-for-jewish-association-serving-the-aging-adult-protective-services-ny/) |
 | Learning, Development, and Rehabilitation Lab at the University of Southern California (CA) | Research Lab Technician | California | Oct 13 | Part-Time, Cognitive, Developmental | [Apply](https://psychologyjobsinternships.wordpress.com/2026/10/13/research-lab-technician-for-the-learning-development-and-rehabilitation-lab-at-the-university-of-southern-california-ca/) |
 | the University of Texas at Dallas | Research Assistant in the Laboratory for Healthy Social-Emotional Development | Dallas | Oct 8 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Research%20Assistant%20in%20the%20Laboratory%20for%20Healthy%20Social.pdf) |
-| Child Health and Human Development Project at the University of Rochester (NY) | Research Assistant | New York | Oct 1 | Full-Time, Cognitive, Developmental | [Apply](https://psychologyjobsinternships.wordpress.com/2026/10/01/research-assistant-for-child-health-and-human-development-project-at-the-university-of-rochester-ny/) |
-| Dialectical Behavioral Therapy for Adolescents Program at Albert Einstein College of Medicine (NY) | Research Associate | New York | Oct 1 | Full-Time, Clinical | [Apply](https://psychologyjobsinternships.wordpress.com/2026/10/01/research-associate-for-the-dialectical-behavioral-therapy-for-adolescents-program-at-albert-einstein-college-of-medicine-ny/) |
 | UC Davis Cognition in Context Lab, | Lab Coordinator Position | California | --- | Full-Time, Research | [Apply](https://psychandneuro.duke.edu/opportunity/lab-coordinator-position-uc-davis-cognition-context-lab) |
 | Psychology.org | Summer Research Program | Remote | --- | Internship, Research | [Apply](https://www.psychology.org/resources/how-to-find-an-internship/) |
 | Allen Institute | Internship in Bioscience | Seattle | --- | Internship, Research | [Apply](https://alleninstitute.org/careers/internships-postbac/#Internship) |

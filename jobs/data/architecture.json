@@ -5,8 +5,8 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075",
-    "posted_date": "2026-10-30",
-    "scraped_date": "2026-11-29",
+    "posted_date": "2026-10-31",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time"
@@ -54,20 +54,6 @@
       "Full-Time"
     ],
     "source": "firms"
-  },
-  {
-    "id": "1d425dac347a4d6300675f7643ed28ac6311237d91fd20a38b5e129f12c12f16",
-    "title": "Designer, Interiors",
-    "company": "HDR",
-    "location": "United States-Texas-Houston",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=195322&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-02",
-    "active": false,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "hdr"
   },
   {
     "id": "1412dca7761a454b0f7294734220b1983dcedabb2fe3b69d298010e356544b70",
@@ -161,147 +147,10 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "e7106607220d6f61e511a28aa5187f4197aff4e8d8fa0c7106446d7508ab2bd7",
-    "title": "Project designer",
-    "company": "Casalta",
-    "location": "New York, USA",
-    "url": "https://www.dezeenjobs.com/job/casalta-project-designer-1123777/",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-07",
-    "active": false,
-    "tags": [
-      "Full-Time",
-      "Interior designer"
-    ],
-    "source": "dezeen"
-  },
-  {
-    "id": "317b4c961a69220c1ba09ed34adb7bab313fef262de1f08fbf131d69880f3f06",
-    "title": "Mechanical Engineering Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Los Angeles, California, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-28",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Revit"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "6f8ee7b88ac1c03979e002073ea60374f0516ef3a2a426d88dc8974516e1dfbe",
-    "title": "Structural Engineering Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Dallas, Texas, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-06",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Revit"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "0c471476221bb4c646d4c3988751ee516d792bc176c234603944aaf23c9663cf",
-    "title": "Project Controls Intern",
-    "company": "HDR",
-    "location": "United States-Washington-Seattle",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196570&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-02",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "279b7ada14dce2651df8775a02ee31a58e6195eeae44549359327e2af2c62698",
-    "title": "Architectural Design Intern",
-    "company": "HDR",
-    "location": "United States-Washington-Seattle",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196647&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-10-02",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "908b17f99bac4c38a060d228d04ae10a499dc5103bb77deff2e9aaf4b81a1591",
-    "title": "Audiovisual Systems Design Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Cleveland, Ohio, United States; Los Angeles, California, United States; Seattle, Washington, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Internship",
-      "Revit"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "d28867b56eb84f1e617543d6b506a4d8bb9ce3e641b3132b263510d89ba47716",
-    "title": "Landscape Architecture Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Dallas, Texas, United States; Los Angeles, California, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441426008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Internship",
-      "Revit",
-      "Rhino",
-      "AutoCAD",
-      "SketchUp"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "277b5db112f2aedd3ab5929e660489e158ae04138ed10c17ece4f6e35a444c0f",
-    "title": "Theater Planning Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Los Angeles, California, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441685008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Internship",
-      "Revit",
-      "AutoCAD"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "9a832025fa6999f8c0bc6f2e8068fa5b0e184c38441bfa96f23421a2b6684104",
-    "title": "Electrical Engineering Intern | Summer 2027",
-    "company": "DLR Group",
-    "location": "Los Angeles, California, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008",
-    "posted_date": "2026-10-01",
-    "scraped_date": "2026-11-29",
-    "active": true,
-    "tags": [
-      "Internship",
-      "Revit"
     ],
     "source": "firms"
   },
@@ -385,8 +234,8 @@
     "location": "Seattle, Washington, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5444635008",
     "posted_date": "2026-10-06",
-    "scraped_date": "2026-10-28",
-    "active": false,
+    "scraped_date": "2026-11-30",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -444,7 +293,7 @@
     "location": "Los Angeles, California, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008",
     "posted_date": "2026-10-09",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -487,7 +336,7 @@
     "location": "Seattle, Washington Portland, Oregon",
     "url": "https://jobs.jobvite.com/nbbj/job/oJ0XAfw0",
     "posted_date": "",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time"
@@ -502,7 +351,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
     "posted_date": "2026-10-30",
     "scraped_date": "2026-11-29",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -614,7 +463,7 @@
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5463666008",
     "posted_date": "2026-10-26",
     "scraped_date": "2026-11-29",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -640,8 +489,8 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112",
-    "posted_date": "2026-10-30",
-    "scraped_date": "2026-11-29",
+    "posted_date": "2026-10-31",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -704,7 +553,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
     "posted_date": "2026-10-30",
     "scraped_date": "2026-11-29",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -746,7 +595,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
     "posted_date": "2026-11-02",
     "scraped_date": "2026-11-29",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -815,7 +664,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -917,7 +766,7 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -931,7 +780,7 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -945,7 +794,7 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship"
@@ -959,7 +808,7 @@
     "location": "San Francisco, USA",
     "url": "https://www.dezeenjobs.com/job/rapt-studio-designer-interior-design-architecture-1133823/",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -977,7 +826,7 @@
     "location": "San Francisco, USA",
     "url": "https://www.dezeenjobs.com/job/rapt-studio-job-captain-interior-design-architecture-1133821/",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -992,7 +841,7 @@
     "location": "San Francisco, USA",
     "url": "https://www.dezeenjobs.com/job/rapt-studio-project-designer-interior-design-architecture-1133818/",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Full-Time",
@@ -1008,7 +857,7 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-11-29",
+    "scraped_date": "2026-11-30",
     "active": true,
     "tags": [
       "Internship",
