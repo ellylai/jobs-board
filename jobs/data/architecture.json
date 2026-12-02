@@ -7,7 +7,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075",
     "posted_date": "2026-10-31",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time"
@@ -147,7 +147,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time"
@@ -234,7 +234,7 @@
     "location": "Seattle, Washington, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5444635008",
     "posted_date": "2026-10-06",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time"
@@ -293,7 +293,7 @@
     "location": "Los Angeles, California, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008",
     "posted_date": "2026-10-09",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time",
@@ -336,7 +336,7 @@
     "location": "Seattle, Washington Portland, Oregon",
     "url": "https://jobs.jobvite.com/nbbj/job/oJ0XAfw0",
     "posted_date": "",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time"
@@ -349,9 +349,9 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-10-30",
-    "scraped_date": "2026-11-29",
-    "active": false,
+    "posted_date": "2026-11-02",
+    "scraped_date": "2026-12-02",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -491,7 +491,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112",
     "posted_date": "2026-10-31",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -551,9 +551,9 @@
     "company": "HKS",
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
-    "posted_date": "2026-10-30",
-    "scraped_date": "2026-11-29",
-    "active": false,
+    "posted_date": "2026-11-02",
+    "scraped_date": "2026-12-02",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -593,9 +593,9 @@
     "company": "HKS",
     "location": "Dallas",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-29",
-    "active": false,
+    "posted_date": "2026-11-03",
+    "scraped_date": "2026-12-02",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -664,7 +664,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Internship"
@@ -767,7 +767,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -781,7 +781,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -795,7 +795,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -808,7 +808,7 @@
     "location": "San Francisco, USA",
     "url": "https://www.dezeenjobs.com/job/rapt-studio-designer-interior-design-architecture-1133823/",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Full-Time",
@@ -827,7 +827,7 @@
     "url": "https://www.dezeenjobs.com/job/rapt-studio-job-captain-interior-design-architecture-1133821/",
     "posted_date": "2026-11-23",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Designer"
@@ -842,7 +842,7 @@
     "url": "https://www.dezeenjobs.com/job/rapt-studio-project-designer-interior-design-architecture-1133818/",
     "posted_date": "2026-11-23",
     "scraped_date": "2026-11-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Interior design",
@@ -857,10 +857,25 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-11-30",
+    "scraped_date": "2026-12-02",
     "active": true,
     "tags": [
       "Internship",
+      "Revit"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "93343968bbf4ee4004353bcb1d1b15d1d1e0dd12de740fda337fde5deb17d457",
+    "title": "Interior Designer",
+    "company": "DLR Group",
+    "location": "New York, New York, United States",
+    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
+    "posted_date": "2026-11-29",
+    "scraped_date": "2026-12-02",
+    "active": true,
+    "tags": [
+      "Full-Time",
       "Revit"
     ],
     "source": "firms"
