@@ -7,7 +7,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075",
     "posted_date": "2026-11-03",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
@@ -147,71 +147,12 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
     ],
     "source": "firms"
-  },
-  {
-    "id": "b5a183fe9085eb0abc6c35c42c3369e0d51eef52c4cfc1e1ec600faa8a375271",
-    "title": "Communications and business development internship",
-    "company": "Future-Future Global",
-    "location": "Remote",
-    "url": "https://www.dezeenjobs.com/job/future-future-global-communications-and-business-development-internship-572926/",
-    "posted_date": "2026-10-05",
-    "scraped_date": "2026-10-12",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Business development",
-      "Communications",
-      "Marketing"
-    ],
-    "source": "dezeen"
-  },
-  {
-    "id": "eb4dfc9418fd69714ba1606709319c559cbf9a8389eeccd290b5cebc6b49abd7",
-    "title": "CAD Water Intern-WG",
-    "company": "HDR",
-    "location": "United States-Texas-Austin",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196369&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-05",
-    "scraped_date": "2026-10-06",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "283bd28e294e0fdc351e9b43deea074c786978cf6a5e1ddb9bb51aa540555cec",
-    "title": "Stormwater Permitting Intern",
-    "company": "HDR",
-    "location": "United States-Texas-Austin",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196627&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-05",
-    "scraped_date": "2026-10-05",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "1cb2ac864cb92b82cfe7111001a32fdf8a748daa20cdabab96ea5eaae4d7f159",
-    "title": "Stormwater Compliance Intern",
-    "company": "HDR",
-    "location": "United States-Texas-Austin",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196627&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-05",
-    "scraped_date": "2026-10-06",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
   },
   {
     "id": "6236fce542aadfa5abfa7adbbb98006fae20e597fb546ced617e1b1a357c5fb5",
@@ -235,7 +176,7 @@
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5444635008",
     "posted_date": "2026-10-06",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -278,9 +219,9 @@
     "company": "HDR",
     "location": "United States-Washington-Seattle",
     "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196836&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-09",
-    "scraped_date": "2026-10-11",
-    "active": false,
+    "posted_date": "2026-12-04",
+    "scraped_date": "2026-12-04",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -293,7 +234,7 @@
     "location": "Los Angeles, California, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008",
     "posted_date": "2026-10-09",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time",
@@ -336,7 +277,7 @@
     "location": "Seattle, Washington Portland, Oregon",
     "url": "https://jobs.jobvite.com/nbbj/job/oJ0XAfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
@@ -349,8 +290,8 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-11-03",
-    "scraped_date": "2026-12-03",
+    "posted_date": "2026-11-04",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
@@ -477,7 +418,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112",
     "posted_date": "2026-11-03",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -537,8 +478,8 @@
     "company": "HKS",
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
-    "posted_date": "2026-11-03",
-    "scraped_date": "2026-12-03",
+    "posted_date": "2026-11-04",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
@@ -579,8 +520,8 @@
     "company": "HKS",
     "location": "Dallas",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
-    "posted_date": "2026-11-03",
-    "scraped_date": "2026-12-03",
+    "posted_date": "2026-11-04",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Full-Time"
@@ -650,7 +591,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Internship"
@@ -753,7 +694,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -767,7 +708,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -781,7 +722,7 @@
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
     "posted_date": "2026-11-19",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -843,7 +784,7 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
     "active": true,
     "tags": [
       "Internship",
@@ -859,10 +800,38 @@
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
     "scraped_date": "2026-12-03",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Revit"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "467312926ffc588612fed7446cf93cdb6375d5805f51938f90b387591d2295a2",
+    "title": "Architecture & Design Studio Intern",
+    "company": "Ralph Lauren Corporation",
+    "location": "New York, NY, US",
+    "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
+    "posted_date": "2026-12-03",
+    "scraped_date": "2026-12-04",
+    "active": true,
+    "tags": [
+      "Internship"
+    ],
+    "source": "archinect"
+  },
+  {
+    "id": "4cd2a3cfa61bd62f3b1d8f32141fda82b31eb7a0ffba21d1f72ea948b47eec47",
+    "title": "Interior Designer I",
+    "company": "Perkins&Will",
+    "location": "San Diego, CA",
+    "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0",
+    "posted_date": "2026-12-04",
+    "scraped_date": "2026-12-04",
+    "active": true,
+    "tags": [
+      "Full-Time"
     ],
     "source": "firms"
   }
