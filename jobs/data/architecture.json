@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Full-Time"
@@ -147,36 +147,8 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "6236fce542aadfa5abfa7adbbb98006fae20e597fb546ced617e1b1a357c5fb5",
-    "title": "Bridge Intern",
-    "company": "HDR",
-    "location": "United States-Texas-Houston",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196786&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-06",
-    "scraped_date": "2026-10-07",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "f97363ef1984c3efe5a01e6ea4d55987aeb6a2f8be1b5b8ea3f42b82ddf77108",
-    "title": "Service Desk Analyst, Entry-Level",
-    "company": "DLR Group",
-    "location": "Seattle, Washington, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5444635008",
-    "posted_date": "2026-10-06",
-    "scraped_date": "2026-12-03",
-    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -220,7 +192,7 @@
     "location": "United States-Washington-Seattle",
     "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196836&tz=GMT%2B00%3A00&tzname=UTC",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Internship"
@@ -234,7 +206,7 @@
     "location": "Los Angeles, California, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008",
     "posted_date": "2026-10-09",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Full-Time",
@@ -277,7 +249,7 @@
     "location": "Seattle, Washington Portland, Oregon",
     "url": "https://jobs.jobvite.com/nbbj/job/oJ0XAfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Full-Time"
@@ -292,7 +264,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
     "posted_date": "2026-11-04",
     "scraped_date": "2026-12-04",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -480,7 +452,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
     "posted_date": "2026-11-04",
     "scraped_date": "2026-12-04",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -522,7 +494,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
     "posted_date": "2026-11-04",
     "scraped_date": "2026-12-04",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -591,7 +563,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Internship"
@@ -785,7 +757,7 @@
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
     "scraped_date": "2026-12-04",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Revit"
@@ -814,7 +786,7 @@
     "location": "New York, NY, US",
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Internship"
@@ -828,7 +800,7 @@
     "location": "San Diego, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-04",
+    "scraped_date": "2026-12-05",
     "active": true,
     "tags": [
       "Full-Time"

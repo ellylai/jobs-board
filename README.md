@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2026-12-04 16:40 UTC_
+_Last updated: 2026-12-05 16:49 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -16,17 +16,13 @@ Every listing is auto-filtered on two axes:
 ## Open roles
 
 <details>
-<summary><strong>🏛️ Architecture</strong> — 12 open role(s)</summary>
+<summary><strong>🏛️ Architecture</strong> — 8 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
 | 🆕 HDR | Resources Marketing Intern | United States-Washington-Seattle | Dec 4 | Internship | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196836&tz=GMT%2B00%3A00&tzname=UTC) |
 | 🆕 Perkins&Will | Interior Designer I | San Diego, CA | Dec 4 | Full-Time | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0) |
-| 🆕 Ralph Lauren Corporation | Architecture & Design Studio Intern | New York, NY, US | Dec 3 | Internship | [Apply](https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern) |
-| CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
-| HKS | Job Captain - Commercial Interiors | Seattle | Nov 4 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783) |
-| HKS | Designer, _MADE | Los Angeles | Nov 4 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796) |
-| HKS | Job Captain - Health | Dallas | Nov 4 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753) |
+| Ralph Lauren Corporation | Architecture & Design Studio Intern | New York, NY, US | Dec 3 | Internship | [Apply](https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern) |
 | Perkins&Will | Spring 2027 Internship | San Francisco, CA | Nov 2 | Internship | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9) |
 | DLR Group | Plumbing Designer | Los Angeles, California, United States | Oct 9 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008) |
 | NBBJ | Interior Designer - Corporate Commercial and Healthcare Practice | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/o5N0zfwb) |
