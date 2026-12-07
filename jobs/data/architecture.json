@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Full-Time"
@@ -99,20 +99,6 @@
     "source": "firms"
   },
   {
-    "id": "8f6a9b92b1047b9f8329516c3b785ca9b21587c0cbf0a023e96038038ffdf6db",
-    "title": "Civil/Highway Co-op",
-    "company": "HDR",
-    "location": "United States-New York-New York",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=195466&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-08",
-    "scraped_date": "2026-10-08",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
     "id": "66bfbb8c1471fbe8a640e044c28897f88cb422263335fc27649f958b31a403b7",
     "title": "Water Resources Intern",
     "company": "HDR",
@@ -147,27 +133,10 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Full-Time"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "7f286e9bcbde8a87b528ef09e7adfa15be39e5a6dd44c365dc9b3d452b6ff854",
-    "title": "High School Design Intern",
-    "company": "DLR Group",
-    "location": "Houston, Texas, United States",
-    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441952008",
-    "posted_date": "2026-10-08",
-    "scraped_date": "2026-10-14",
-    "active": false,
-    "tags": [
-      "Internship",
-      "Revit",
-      "Rhino",
-      "SketchUp"
     ],
     "source": "firms"
   },
@@ -193,7 +162,7 @@
     "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196836&tz=GMT%2B00%3A00&tzname=UTC",
     "posted_date": "2026-12-04",
     "scraped_date": "2026-12-06",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -206,7 +175,7 @@
     "location": "Los Angeles, California, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008",
     "posted_date": "2026-10-09",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Full-Time",
@@ -249,7 +218,7 @@
     "location": "Seattle, Washington Portland, Oregon",
     "url": "https://jobs.jobvite.com/nbbj/job/oJ0XAfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Full-Time"
@@ -264,7 +233,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
     "posted_date": "2026-11-06",
     "scraped_date": "2026-12-06",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -452,7 +421,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
     "posted_date": "2026-11-06",
     "scraped_date": "2026-12-06",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -494,7 +463,7 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
     "posted_date": "2026-11-06",
     "scraped_date": "2026-12-06",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -563,7 +532,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Internship"
@@ -756,8 +725,8 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-12-04",
-    "active": false,
+    "scraped_date": "2026-12-07",
+    "active": true,
     "tags": [
       "Internship",
       "Revit"
@@ -786,7 +755,7 @@
     "location": "New York, NY, US",
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Internship"
@@ -800,10 +769,25 @@
     "location": "San Diego, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-06",
+    "scraped_date": "2026-12-07",
     "active": true,
     "tags": [
       "Full-Time"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "2a06547a5245b6c70b1ae01da9ff9d2d721330bce67428590b3aee4f96e89267",
+    "title": "Technology Student Intern",
+    "company": "CannonDesign",
+    "location": "Houston, TX",
+    "url": "http://www.cannondesign.com/careers/?gh_jid=8972358002",
+    "posted_date": "2026-12-04",
+    "scraped_date": "2026-12-07",
+    "active": true,
+    "tags": [
+      "Internship",
+      "Revit"
     ],
     "source": "firms"
   }
