@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2026-12-07 21:25 UTC_
+_Last updated: 2026-12-08 20:01 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -16,29 +16,28 @@ Every listing is auto-filtered on two axes:
 ## Open roles
 
 <details>
-<summary><strong>🏛️ Architecture</strong> — 9 open role(s)</summary>
+<summary><strong>🏛️ Architecture</strong> — 7 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
+| 🆕 L'Observatoire International | Lighting designers | New York, USA | Dec 8 | Internship, Lighting designer | [Apply](https://www.dezeenjobs.com/job/lobservatoire-international-lighting-designers-587744/) |
 | Perkins&Will | Interior Designer I | San Diego, CA | Dec 4 | Full-Time | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0) |
-| CannonDesign | Technology Student Intern | Houston, TX | Dec 4 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8972358002) |
 | Ralph Lauren Corporation | Architecture & Design Studio Intern | New York, NY, US | Dec 3 | Internship | [Apply](https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern) |
-| CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
+| DLR Group | Interior Designer | New York, New York, United States | Nov 29 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008) |
 | Perkins&Will | Spring 2027 Internship | San Francisco, CA | Nov 2 | Internship | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9) |
-| DLR Group | Plumbing Designer | Los Angeles, California, United States | Oct 9 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5449010008) |
 | NBBJ | Interior Designer - Corporate Commercial and Healthcare Practice | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/o5N0zfwb) |
 | NBBJ | Interior Designer - Corporate, Commercial Practice | Los Angeles, California | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oaHQAfw1) |
-| NBBJ | Interior Designer - Healthcare Practice | Seattle, Washington Portland, Oregon | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oJ0XAfw0) |
 
 </details>
 
 <details>
-<summary><strong>🧠 Psychology</strong> — 29 open role(s)</summary>
+<summary><strong>🧠 Psychology</strong> — 30 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 NYU Langone Health | Psychology Intern | New York City | Dec 7 | Full-Time, Clinical, Counseling, Behavioral | [Apply](https://cpd.emory.edu/jobs/nyu-langone-health-psychology-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| 🆕 APA | Internships at APA - Course Adoption Marketing Intern | Remote | Dec 7 | Internship | [Apply](https://jobgether.com/offer/6a8023ad490731f1e1a4477e-internships-at-apa---course-adoption-marketing-intern?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 MantraCare | Psychology Internships / Training in USA (Remote) | Remote | Dec 8 | Internship, Counseling | [Apply](https://mantra.care/careers/psychology-internship-in-united-states/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 NYU Langone Health | Psychology Intern | New York City | Dec 8 | Full-Time, Clinical, Counseling, Behavioral | [Apply](https://cpd.emory.edu/jobs/nyu-langone-health-psychology-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Positive Psychology | Remote Psychology & Wellbeing Content Creation Intern | Remote | Dec 5 | Full-Time | [Apply](https://www.jobleads.com/us/job/remote-psychology-wellbeing-content-creation-intern--united-states--ed5285eb2e2af95ef18219f21780d2ab4?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Stanford University | Social Science Research Coordinator in the Stanford Neurodevelopment, Affect, and Psychopathology (SNAP) Laboratory | California | Dec 1 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf) |
 | Loma Linda University | Research Assistant in the Biobehavioral Effects of Adversity, Trauma, and Stress (BEATS) Lab | California | Nov 25 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Seaver Autism Center | New York City | Nov 23 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf) |
