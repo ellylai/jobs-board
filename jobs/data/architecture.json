@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Full-Time"
@@ -118,7 +118,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Full-Time"
@@ -187,9 +187,9 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-11-06",
-    "scraped_date": "2026-12-06",
-    "active": false,
+    "posted_date": "2026-11-09",
+    "scraped_date": "2026-12-09",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -375,9 +375,9 @@
     "company": "HKS",
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
-    "posted_date": "2026-11-06",
-    "scraped_date": "2026-12-06",
-    "active": false,
+    "posted_date": "2026-11-09",
+    "scraped_date": "2026-12-09",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -417,9 +417,9 @@
     "company": "HKS",
     "location": "Dallas",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
-    "posted_date": "2026-11-06",
-    "scraped_date": "2026-12-06",
-    "active": false,
+    "posted_date": "2026-11-09",
+    "scraped_date": "2026-12-09",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -488,7 +488,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Internship"
@@ -696,7 +696,7 @@
     "location": "New York, New York, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Full-Time",
@@ -711,7 +711,7 @@
     "location": "New York, NY, US",
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Internship"
@@ -725,7 +725,7 @@
     "location": "San Diego, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=ed1477b9-56fc-400d-ae5e-586826aa26c0",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Full-Time"
@@ -754,12 +754,26 @@
     "location": "New York, USA",
     "url": "https://www.dezeenjobs.com/job/lobservatoire-international-lighting-designers-587744/",
     "posted_date": "2026-12-08",
-    "scraped_date": "2026-12-08",
+    "scraped_date": "2026-12-09",
     "active": true,
     "tags": [
       "Internship",
       "Lighting designer"
     ],
     "source": "dezeen"
+  },
+  {
+    "id": "1b1bd83c2e0a6f400bbc734cfcc7b9d41146f76bcee0a732c8de86576bbe90ab",
+    "title": "Engineering Intern",
+    "company": "HDR",
+    "location": "United States-Texas-Houston",
+    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197984&tz=GMT%2B00%3A00&tzname=UTC",
+    "posted_date": "2026-12-09",
+    "scraped_date": "2026-12-09",
+    "active": true,
+    "tags": [
+      "Internship"
+    ],
+    "source": "hdr"
   }
 ]
