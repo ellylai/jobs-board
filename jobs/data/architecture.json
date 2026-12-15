@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Full-Time"
@@ -104,7 +104,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Full-Time"
@@ -147,62 +147,6 @@
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
     "posted_date": "2026-11-12",
     "scraped_date": "2026-12-12",
-    "active": false,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "ef1036498b783349bcdea926be39cf5512d37052fe7cebeeca5bdbc53920e346",
-    "title": "Interior Design Intern",
-    "company": "HDR",
-    "location": "United States-Washington-Seattle",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196867&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-15",
-    "scraped_date": "2026-10-16",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "9d0b73ac20101d5abd5e0ef48e25f5803943f06553e5f630c684eeb1d4c4a15c",
-    "title": "Technology Designer",
-    "company": "HDR",
-    "location": "United States-Texas-Dallas",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197098&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-15",
-    "scraped_date": "2026-10-16",
-    "active": false,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "ece830fc2395b0ab1fcb8626f6b2fd99f5ea3ab54d9ba94c5355b715db422b0a",
-    "title": "Architectural Intern",
-    "company": "HDR",
-    "location": "United States-New York-New York",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197128&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-16",
-    "scraped_date": "2026-10-19",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "7788d5bb91e4bbc147a98595eb21328b300a4a608db11905dfa810240fcb6f2f",
-    "title": "Designer",
-    "company": "SOM",
-    "location": "San Francisco",
-    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/San-Francisco/Designer-Architect_R-4148",
-    "posted_date": "2026-10-16",
-    "scraped_date": "2026-11-15",
     "active": false,
     "tags": [
       "Full-Time"
@@ -446,7 +390,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship"
@@ -639,7 +583,7 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship",
@@ -655,7 +599,7 @@
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
     "scraped_date": "2026-12-13",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Revit"
@@ -669,7 +613,7 @@
     "location": "New York, NY, US",
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship"
@@ -683,7 +627,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa",
     "posted_date": "2026-12-11",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Full-Time"
@@ -697,7 +641,7 @@
     "location": "Houston, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8972358002",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship",
@@ -712,7 +656,7 @@
     "location": "New York, USA",
     "url": "https://www.dezeenjobs.com/job/lobservatoire-international-lighting-designers-587744/",
     "posted_date": "2026-12-08",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship",
@@ -741,7 +685,7 @@
     "location": "Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts",
     "url": "https://jobs.jobvite.com/nbbj/job/o4odBfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-13",
+    "scraped_date": "2026-12-15",
     "active": true,
     "tags": [
       "Internship"
