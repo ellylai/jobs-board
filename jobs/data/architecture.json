@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Full-Time"
@@ -104,7 +104,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Full-Time"
@@ -145,9 +145,9 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-11-12",
-    "scraped_date": "2026-12-12",
-    "active": false,
+    "posted_date": "2026-11-16",
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -157,11 +157,11 @@
     "id": "50b45ba37f5de25c05e540ad52ad9bef3e554258350168fc19260aee1fcc55e9",
     "title": "Substation Structural Intern",
     "company": "HDR",
-    "location": "United States-Texas-Houston",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=196688&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-19",
-    "scraped_date": "2026-10-20",
-    "active": false,
+    "location": "United States-Texas-Austin",
+    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197673&tz=GMT%2B00%3A00&tzname=UTC",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -277,9 +277,9 @@
     "company": "HKS",
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
-    "posted_date": "2026-11-12",
-    "scraped_date": "2026-12-12",
-    "active": false,
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -390,7 +390,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Internship"
@@ -583,7 +583,7 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Internship",
@@ -613,7 +613,7 @@
     "location": "New York, NY, US",
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Internship"
@@ -627,7 +627,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa",
     "posted_date": "2026-12-11",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Full-Time"
@@ -642,7 +642,7 @@
     "url": "http://www.cannondesign.com/careers/?gh_jid=8972358002",
     "posted_date": "2026-12-04",
     "scraped_date": "2026-12-15",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Revit"
@@ -655,8 +655,8 @@
     "company": "L'Observatoire International",
     "location": "New York, USA",
     "url": "https://www.dezeenjobs.com/job/lobservatoire-international-lighting-designers-587744/",
-    "posted_date": "2026-12-08",
-    "scraped_date": "2026-12-15",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Internship",
@@ -685,10 +685,24 @@
     "location": "Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts",
     "url": "https://jobs.jobvite.com/nbbj/job/o4odBfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
       "Internship"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "6f30f65a084f5910dc963cc13de82e5ab64377119b3bd6e83d5ed940f70b9aad",
+    "title": "Designer, Culture",
+    "company": "HKS",
+    "location": "New York",
+    "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/New-York/Designer--Culture_2026-03859-1",
+    "posted_date": "2026-12-15",
+    "scraped_date": "2026-12-16",
+    "active": true,
+    "tags": [
+      "Full-Time"
     ],
     "source": "firms"
   }
