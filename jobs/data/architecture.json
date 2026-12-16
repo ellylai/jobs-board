@@ -5,9 +5,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075",
-    "posted_date": "2026-11-03",
-    "scraped_date": "2026-12-03",
-    "active": false,
+    "posted_date": "2026-11-16",
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -161,7 +161,7 @@
     "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197673&tz=GMT%2B00%3A00&tzname=UTC",
     "posted_date": "2026-12-15",
     "scraped_date": "2026-12-16",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -215,9 +215,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112",
-    "posted_date": "2026-11-03",
-    "scraped_date": "2026-12-03",
-    "active": false,
+    "posted_date": "2026-11-16",
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -277,7 +277,7 @@
     "company": "HKS",
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-14",
     "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
@@ -492,8 +492,8 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-03",
-    "active": false,
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -506,8 +506,8 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-03",
-    "active": false,
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -520,8 +520,8 @@
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-03",
-    "active": false,
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -584,7 +584,7 @@
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
     "scraped_date": "2026-12-16",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Revit"
@@ -641,8 +641,8 @@
     "location": "Houston, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8972358002",
     "posted_date": "2026-12-04",
-    "scraped_date": "2026-12-15",
-    "active": false,
+    "scraped_date": "2026-12-16",
+    "active": true,
     "tags": [
       "Internship",
       "Revit"
@@ -698,7 +698,7 @@
     "company": "HKS",
     "location": "New York",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/New-York/Designer--Culture_2026-03859-1",
-    "posted_date": "2026-12-15",
+    "posted_date": "2026-12-14",
     "scraped_date": "2026-12-16",
     "active": true,
     "tags": [
