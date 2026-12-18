@@ -63,7 +63,7 @@
     "location": "California",
     "url": "https://psychandneuro.duke.edu/opportunity/lab-coordinator-position-uc-davis-cognition-context-lab",
     "posted_date": "",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -301,8 +301,8 @@
     "company": "MantraCare",
     "location": "Remote",
     "url": "https://mantra.care/careers/psychology-internship-in-united-states/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-12-17",
-    "scraped_date": "2026-12-17",
+    "posted_date": "2026-12-18",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Internship",
@@ -358,58 +358,14 @@
     "source": "indeed"
   },
   {
-    "id": "2458d8881904701248eb7422b887e8ac015bf294a121683480a8cba2e7935343",
-    "title": "Psychology Intern: Drive Impact, Build Connections, Transform Lives!",
-    "company": "CareMe Health",
-    "location": "Remote",
-    "url": "https://us.jobrapido.com/jobpreview/8308267748362813440?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-10-19",
-    "scraped_date": "2026-10-19",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "6bb2425113abab8a9ef7a1c0854108ab003b3ead65ec99858175c228d3eac5b4",
-    "title": "Clinical Research Coordinator Studying Loss-of-Control Eating in the Berner Lab",
-    "company": "Icahn School of Medicine",
-    "location": "New York City",
-    "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Clinical%20Research%20Coordinator%20Position_R01_LOC_2026.docx.pdf",
-    "posted_date": "2026-10-19",
-    "scraped_date": "2026-12-17",
-    "active": true,
-    "tags": [
-      "Full-Time",
-      "Research"
-    ],
-    "source": "harvard"
-  },
-  {
-    "id": "7f3f535f89080e0d8fa6bb71a07eb70e37c76fac11014ce91da6894bae9c15e7",
-    "title": "Clinical Research Coordinator Studying Food Craving in the Berner Lab",
-    "company": "Icahn School of Medicine",
-    "location": "New York City",
-    "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-10/Clinical%20Research%20Coordinator%20Position_R01_FC_2026.docx.pdf",
-    "posted_date": "2026-10-19",
-    "scraped_date": "2026-12-17",
-    "active": true,
-    "tags": [
-      "Full-Time",
-      "Research"
-    ],
-    "source": "harvard"
-  },
-  {
     "id": "3a764d2150a72dcbecaa1d9d21bb24cf1db2748a1dfdfa36cc01bb51ade5e839",
     "title": "Staff Research Associate in the Brain & Body Lab (BABLab) and Social Affective Neuroscience and Development (SAND) Lab",
     "company": "UCLA",
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Staff%20Research%20Associate%20at%20UCLA.pdf",
     "posted_date": "2026-11-17",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time",
       "Research"
@@ -499,7 +455,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/06/summer-internship-program-with-the-developmental-moral-psychology-lab-at-cornell-university-ny/",
     "posted_date": "2026-11-06",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Internship",
@@ -515,7 +471,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/ISMMS%20Project%20Coordinator%2C%20Center%20for%20Computational%20Psychiatry.pdf",
     "posted_date": "2026-11-04",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -562,7 +518,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/07/project-coordinator-for-the-center-for-computational-psychiatry-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-07",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -639,7 +595,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/clinical-research-coordinator-for-the-center-of-excellence-in-eating-and-weight-disorders-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -654,7 +610,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/behavioral-health-specialist-for-newport-healthcare-at-shingle-springs-ca/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -713,8 +669,8 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time",
       "Research"
@@ -744,8 +700,8 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf",
     "posted_date": "2026-11-25",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time",
       "Research"
@@ -759,7 +715,7 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf",
     "posted_date": "2026-12-01",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -773,8 +729,8 @@
     "company": "NYU Langone Health",
     "location": "New York City",
     "url": "https://cpd.emory.edu/jobs/nyu-langone-health-psychology-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-12-17",
-    "scraped_date": "2026-12-17",
+    "posted_date": "2026-12-18",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -806,7 +762,7 @@
     "url": "https://www.jobleads.com/us/job/remote-psychology-wellbeing-content-creation-intern--united-states--ed5285eb2e2af95ef18219f21780d2ab4?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
     "posted_date": "2026-12-12",
     "scraped_date": "2026-12-17",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time"
     ],
@@ -819,7 +775,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/12/10/behavioral-health-case-manager-for-lake-county-ca/",
     "posted_date": "2026-12-10",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",
@@ -878,7 +834,7 @@
     "location": "Remote",
     "url": "https://www.jobleads.com/us/job/assessment-research-intern-at-university-of-michigan--united-states--ee2bb3a4dab89a2c5d52b92819b77184c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
     "posted_date": "2026-11-20",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time",

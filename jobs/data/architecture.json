@@ -19,9 +19,9 @@
     "company": "SOM",
     "location": "Austin",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Austin/Designer---Architecture--Austin-TX-_R-4062",
-    "posted_date": "2026-11-05",
-    "scraped_date": "2026-11-15",
-    "active": false,
+    "posted_date": "2026-11-18",
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time"
@@ -104,7 +104,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time"
@@ -145,9 +145,9 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-11-16",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-18",
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -245,9 +245,9 @@
     "company": "SOM",
     "location": "Austin",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Austin/Junior-Designer---Architecture_R-4225",
-    "posted_date": "2026-11-06",
-    "scraped_date": "2026-11-15",
-    "active": false,
+    "posted_date": "2026-11-18",
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -278,8 +278,8 @@
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
     "posted_date": "2026-12-14",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -375,9 +375,9 @@
     "company": "SOM",
     "location": "New York",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Summer-Intern---Landscape_R-4207",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-15",
-    "active": false,
+    "posted_date": "2026-11-18",
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -390,7 +390,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Internship"
@@ -403,9 +403,9 @@
     "company": "SOM",
     "location": "New York",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Finance-Intern_R-4214",
-    "posted_date": "2026-11-04",
-    "scraped_date": "2026-11-15",
-    "active": false,
+    "posted_date": "2026-11-18",
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -584,7 +584,7 @@
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
     "scraped_date": "2026-12-17",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Revit"
@@ -598,8 +598,8 @@
     "location": "New York, New York, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
-    "scraped_date": "2026-12-13",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time",
       "Revit"
@@ -614,7 +614,7 @@
     "url": "https://archinect.com/jobs/entry/150577590/architecture-design-studio-intern",
     "posted_date": "2026-12-03",
     "scraped_date": "2026-12-17",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship"
     ],
@@ -627,7 +627,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa",
     "posted_date": "2026-12-11",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Full-Time"
@@ -656,7 +656,7 @@
     "location": "New York, USA",
     "url": "https://www.dezeenjobs.com/job/lobservatoire-international-lighting-designers-587744/",
     "posted_date": "2026-12-15",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Internship",
@@ -685,7 +685,7 @@
     "location": "Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts",
     "url": "https://jobs.jobvite.com/nbbj/job/o4odBfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
     "active": true,
     "tags": [
       "Internship"
@@ -699,10 +699,52 @@
     "location": "New York",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/New-York/Designer--Culture_2026-03859-1",
     "posted_date": "2026-12-14",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "scraped_date": "2026-12-18",
+    "active": true,
     "tags": [
       "Full-Time"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "b21294c86a5de1517e3d322c515540c4178402cdcad630afbb6c7355352a410a",
+    "title": "Civil/Highway Intern (Summer)",
+    "company": "HDR",
+    "location": "United States-New York-New York",
+    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198634&tz=GMT%2B00%3A00&tzname=UTC",
+    "posted_date": "2026-12-17",
+    "scraped_date": "2026-12-18",
+    "active": true,
+    "tags": [
+      "Internship"
+    ],
+    "source": "hdr"
+  },
+  {
+    "id": "2a03d4c50ea5f8bd5e32f1d3f7f6b4539dcd89caa93229544d0fb5cf8157bbac",
+    "title": "Marketing Intern",
+    "company": "SOM",
+    "location": "Los Angeles",
+    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Los-Angeles/Marketing-Intern_R-4236",
+    "posted_date": "2026-12-08",
+    "scraped_date": "2026-12-18",
+    "active": true,
+    "tags": [
+      "Internship"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "2074972c0790b020bb5084ecc6743c585360c6b3c10b0a54491dcbe637b91e4c",
+    "title": "Computational Design Intern",
+    "company": "SOM",
+    "location": "New York",
+    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Computational-Design-Intern_R-4241",
+    "posted_date": "2026-12-02",
+    "scraped_date": "2026-12-18",
+    "active": true,
+    "tags": [
+      "Internship"
     ],
     "source": "firms"
   }
