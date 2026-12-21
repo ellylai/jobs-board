@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2026-12-20 14:02 UTC_
+_Last updated: 2026-12-21 17:32 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -30,13 +30,13 @@ Every listing is auto-filtered on two axes:
 </details>
 
 <details>
-<summary><strong>🧠 Psychology</strong> — 29 open role(s)</summary>
+<summary><strong>🧠 Psychology</strong> — 28 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 MantraCare | Psychology Internships / Training in USA (Remote) | Remote | Dec 20 | Internship, Counseling | [Apply](https://mantra.care/careers/psychology-internship-in-united-states/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| 🆕 Overcome | Remote Clinical Psychology Intern — Accredited Training & Global Coaching | Remote | Dec 20 | Full-Time, Clinical | [Apply](https://talents.vaia.com/companies/overcome/remote-clinical-psychology-intern-accredited-training-global-coaching-131450733/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| 🆕 NYU Langone Health | Psychology Intern | New York City | Dec 20 | Full-Time, Clinical, Counseling, Behavioral | [Apply](https://cpd.emory.edu/jobs/nyu-langone-health-psychology-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 MantraCare | Psychology Internships / Training in USA (Remote) | Remote | Dec 21 | Internship, Counseling | [Apply](https://mantra.care/careers/psychology-internship-in-united-states/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 Overcome | Remote Clinical Psychology Intern — Accredited Training & Global Coaching | Remote | Dec 21 | Full-Time, Clinical | [Apply](https://talents.vaia.com/companies/overcome/remote-clinical-psychology-intern-accredited-training-global-coaching-131450733/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 NYU Langone Health | Psychology Intern | New York City | Dec 21 | Full-Time, Clinical, Counseling, Behavioral | [Apply](https://cpd.emory.edu/jobs/nyu-langone-health-psychology-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Berner Lab | New York City | Dec 18 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Clinical%20Research%20Coordinator%20Position_Mount%20Sinai_2027.pdf) |
 | Lake County (CA) | Behavioral Health Case Manager | California | Dec 10 | Full-Time, Clinical, Social | [Apply](https://psychologyjobsinternships.wordpress.com/2026/12/10/behavioral-health-case-manager-for-lake-county-ca/) |
 | Stanford University | Social Science Research Coordinator in the Stanford Neurodevelopment, Affect, and Psychopathology (SNAP) Laboratory | California | Dec 1 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf) |
@@ -47,7 +47,6 @@ Every listing is auto-filtered on two axes:
 | UCLA | Staff Research Associate in the Brain & Body Lab (BABLab) and Social Affective Neuroscience and Development (SAND) Lab | California | Nov 17 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Staff%20Research%20Associate%20at%20UCLA.pdf) |
 | Center for Computational Psychiatry at the Icahn School of Medicine at Mount Sinai (NY) | Project Coordinator | New York | Nov 7 | Full-Time, Clinical | [Apply](https://psychologyjobsinternships.wordpress.com/2026/11/07/project-coordinator-for-the-center-for-computational-psychiatry-at-the-icahn-school-of-medicine-at-mount-sinai-ny/) |
 | Cornell University (NY) | Summer Internship Program with the Developmental Moral Psychology Lab | New York | Nov 6 | Internship, Developmental, Social | [Apply](https://psychologyjobsinternships.wordpress.com/2026/11/06/summer-internship-program-with-the-developmental-moral-psychology-lab-at-cornell-university-ny/) |
-| the Icahn School of Medicine at Mount Sinai | Project Coordinator in the Center for Computational Psychiatry | New York City | Nov 4 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/ISMMS%20Project%20Coordinator%2C%20Center%20for%20Computational%20Psychiatry.pdf) |
 | UC Davis Cognition in Context Lab, | Lab Coordinator Position | California | --- | Full-Time, Research | [Apply](https://psychandneuro.duke.edu/opportunity/lab-coordinator-position-uc-davis-cognition-context-lab) |
 | Psychology.org | Summer Research Program | Remote | --- | Internship, Research | [Apply](https://www.psychology.org/resources/how-to-find-an-internship/) |
 | Allen Institute | Internship in Bioscience | Seattle | --- | Internship, Research | [Apply](https://alleninstitute.org/careers/internships-postbac/#Internship) |
