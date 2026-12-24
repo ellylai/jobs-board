@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2026-12-23 15:29 UTC_
+_Last updated: 2026-12-24 15:23 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -16,32 +16,32 @@ Every listing is auto-filtered on two axes:
 ## Open roles
 
 <details>
-<summary><strong>🏛️ Architecture</strong> — 11 open role(s)</summary>
+<summary><strong>🏛️ Architecture</strong> — 9 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 HDR | Facilities Design Intern | United States-California-Los Angeles | Dec 22 | Internship | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198738&tz=GMT%2B00%3A00&tzname=UTC) |
-| 🆕 DLR Group | Telecommunications + Security Designer | Charlotte, North Carolina, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; Omaha, Nebraska, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Seattle, Washington, United States | Dec 22 | Full-Time, Revit, AutoCAD | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5464345008) |
-| HKS | Designer, _MADE | Los Angeles | Dec 14 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796) |
-| HKS | Designer, Culture | New York | Dec 14 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/New-York/Designer--Culture_2026-03859-1) |
+| DLR Group | Telecommunications + Security Designer | Charlotte, North Carolina, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; Omaha, Nebraska, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Seattle, Washington, United States | Dec 22 | Full-Time, Revit, AutoCAD | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5464345008) |
 | Perkins&Will | Interior Designer I | San Francisco, CA | Dec 11 | Full-Time | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa) |
 | DLR Group | Interior Designer | New York, New York, United States | Nov 29 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008) |
-| HKS | Job Captain - Commercial Interiors | Seattle | Nov 23 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783) |
-| HKS | Job Captain - Health | Dallas | Nov 23 | Full-Time | [Apply](https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753) |
+| CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
+| Perkins&Will | Spring 2027 Internship | San Francisco, CA | Nov 2 | Internship | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9) |
 | NBBJ | Interior Designer - Corporate Commercial and Healthcare Practice | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/o5N0zfwb) |
 | NBBJ | Interior Designer - Corporate, Commercial Practice | Los Angeles, California | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oaHQAfw1) |
 | NBBJ | Summer Internship | Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts | --- | Internship | [Apply](https://jobs.jobvite.com/nbbj/job/o4odBfw0) |
+| NBBJ | Physical Designer | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oj4gBfwY) |
 
 </details>
 
 <details>
-<summary><strong>🧠 Psychology</strong> — 27 open role(s)</summary>
+<summary><strong>🧠 Psychology</strong> — 29 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 Overcome | Remote Clinical Psychology Intern — Accredited Training & Global Coaching | Remote | Dec 23 | Full-Time, Clinical | [Apply](https://talents.vaia.com/companies/overcome/remote-clinical-psychology-intern-accredited-training-global-coaching-131450733/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 Overcome | Remote Clinical Psychology Intern — Accredited Training & Global Coaching | Remote | Dec 24 | Full-Time, Clinical | [Apply](https://talents.vaia.com/companies/overcome/remote-clinical-psychology-intern-accredited-training-global-coaching-131450733/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 APA | Internships at APA - APA Advocacy Office | Remote | Dec 24 | Internship, Behavioral | [Apply](https://talents.vaia.com/companies/apa/internships-at-apa-apa-advocacy-office-236077134/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Berner Lab | New York City | Dec 18 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Clinical%20Research%20Coordinator%20Position_Mount%20Sinai_2027.pdf) |
 | Lake County (CA) | Behavioral Health Case Manager | California | Dec 10 | Full-Time, Clinical, Social | [Apply](https://psychologyjobsinternships.wordpress.com/2026/12/10/behavioral-health-case-manager-for-lake-county-ca/) |
+| Pathlight Eating Recovery Center (WA) | Treatment Coordinator Administrative Assistant | Remote | Dec 3 | Full-Time, Clinical | [Apply](https://psychologyjobsinternships.wordpress.com/2026/12/03/treatment-coordinator-administrative-assistant-for-pathlight-eating-recovery-center-wa/) |
 | Stanford University | Social Science Research Coordinator in the Stanford Neurodevelopment, Affect, and Psychopathology (SNAP) Laboratory | California | Dec 1 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf) |
 | Loma Linda University | Research Assistant in the Biobehavioral Effects of Adversity, Trauma, and Stress (BEATS) Lab | California | Nov 25 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Seaver Autism Center | New York City | Nov 23 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf) |
