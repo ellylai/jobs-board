@@ -5,9 +5,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Architectural-Intern--Interiors-_JR202600075",
-    "posted_date": "2026-11-16",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -19,9 +19,9 @@
     "company": "SOM",
     "location": "Austin",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Austin/Designer---Architecture--Austin-TX-_R-4062",
-    "posted_date": "2026-11-18",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time"
@@ -90,7 +90,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time"
@@ -131,9 +131,9 @@
     "company": "HKS",
     "location": "Seattle",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Seattle/Job-Captain---Commercial-Interiors_2026-03783",
-    "posted_date": "2026-11-23",
-    "scraped_date": "2026-12-23",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -154,28 +154,14 @@
     "source": "hdr"
   },
   {
-    "id": "4dcd7209ce3fec248d80f18517222ee74a6d537aa9c67b538700a347ad08add5",
-    "title": "Technology Designer 1",
-    "company": "HDR",
-    "location": "United States-Texas-Dallas",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197399&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-10-27",
-    "scraped_date": "2026-10-28",
-    "active": false,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "hdr"
-  },
-  {
     "id": "b2a845cedfbd8216fa02105d51e6c67c6a7092ffa429fd2d08635502ce10bd27",
     "title": "Computational Urban Designer Intern",
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Computational-Urban-Designer-Intern_JR202600112",
-    "posted_date": "2026-11-16",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -203,9 +189,9 @@
     "company": "SOM",
     "location": "Austin",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Austin/Junior-Designer---Architecture_R-4225",
-    "posted_date": "2026-11-18",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -236,8 +222,8 @@
     "location": "Los Angeles",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Los-Angeles/Designer---MADE_2026-03796",
     "posted_date": "2026-12-14",
-    "scraped_date": "2026-12-23",
-    "active": false,
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -277,9 +263,9 @@
     "company": "HKS",
     "location": "Dallas",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/Dallas/Job-Captain_2026-03753",
-    "posted_date": "2026-11-23",
-    "scraped_date": "2026-12-23",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -333,9 +319,9 @@
     "company": "SOM",
     "location": "New York",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Summer-Intern---Landscape_R-4207",
-    "posted_date": "2026-11-18",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -348,7 +334,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
     "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Internship"
@@ -361,9 +347,9 @@
     "company": "SOM",
     "location": "New York",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Finance-Intern_R-4214",
-    "posted_date": "2026-11-18",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -449,9 +435,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Project-Design-Focus-_JR202600122",
-    "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -463,9 +449,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
-    "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -477,9 +463,9 @@
     "company": "KPF",
     "location": "New York",
     "url": "https://kpf.wd5.myworkdayjobs.com/en-US/KPF_Careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
-    "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-16",
-    "active": false,
+    "posted_date": "2026-11-26",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -541,7 +527,7 @@
     "location": "Dallas, TX",
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Internship",
@@ -556,7 +542,7 @@
     "location": "New York, New York, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time",
@@ -585,7 +571,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa",
     "posted_date": "2026-12-11",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time"
@@ -643,7 +629,7 @@
     "location": "Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts",
     "url": "https://jobs.jobvite.com/nbbj/job/o4odBfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Internship"
@@ -656,9 +642,9 @@
     "company": "HKS",
     "location": "New York",
     "url": "https://hksinc.wd501.myworkdayjobs.com/en-US/HKSCareers/job/New-York/Designer--Culture_2026-03859-1",
-    "posted_date": "2026-12-14",
-    "scraped_date": "2026-12-23",
-    "active": false,
+    "posted_date": "2026-12-23",
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Full-Time"
     ],
@@ -685,8 +671,8 @@
     "location": "Los Angeles",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Los-Angeles/Marketing-Intern_R-4236",
     "posted_date": "2026-12-08",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -699,8 +685,8 @@
     "location": "New York",
     "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Computational-Design-Intern_R-4241",
     "posted_date": "2026-12-02",
-    "scraped_date": "2026-12-18",
-    "active": false,
+    "scraped_date": "2026-12-26",
+    "active": true,
     "tags": [
       "Internship"
     ],
@@ -727,7 +713,7 @@
     "location": "Charlotte, North Carolina, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; Omaha, Nebraska, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Seattle, Washington, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5464345008",
     "posted_date": "2026-12-22",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time",
@@ -743,10 +729,24 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/oj4gBfwY",
     "posted_date": "",
-    "scraped_date": "2026-12-25",
+    "scraped_date": "2026-12-26",
     "active": true,
     "tags": [
       "Full-Time"
+    ],
+    "source": "firms"
+  },
+  {
+    "id": "638ce1060636babedad781d18fc97da8f4131c561cedb58ecb4b5b26e35acb8a",
+    "title": "Product Development Intern",
+    "company": "SOM",
+    "location": "New York",
+    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/New-York/Product-Development-Intern_R-4257",
+    "posted_date": "2026-12-22",
+    "scraped_date": "2026-12-26",
+    "active": true,
+    "tags": [
+      "Internship"
     ],
     "source": "firms"
   }
