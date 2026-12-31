@@ -64,7 +64,7 @@
     "url": "https://psychandneuro.duke.edu/opportunity/lab-coordinator-position-uc-davis-cognition-context-lab",
     "posted_date": "",
     "scraped_date": "2026-12-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Research"
@@ -303,7 +303,7 @@
     "url": "https://mantra.care/careers/psychology-internship-in-united-states/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
     "posted_date": "2026-12-30",
     "scraped_date": "2026-12-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Counseling"
@@ -332,8 +332,8 @@
     "company": "Overcome",
     "location": "Remote",
     "url": "https://talents.vaia.com/companies/overcome/remote-clinical-psychology-intern-accredited-training-global-coaching-131450733/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-12-30",
-    "scraped_date": "2026-12-30",
+    "posted_date": "2026-12-31",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -348,7 +348,7 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Staff%20Research%20Associate%20at%20UCLA.pdf",
     "posted_date": "2026-11-17",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -439,7 +439,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/06/summer-internship-program-with-the-developmental-moral-psychology-lab-at-cornell-university-ny/",
     "posted_date": "2026-11-06",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Internship",
@@ -455,7 +455,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/ISMMS%20Project%20Coordinator%2C%20Center%20for%20Computational%20Psychiatry.pdf",
     "posted_date": "2026-11-04",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -502,7 +502,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/07/project-coordinator-for-the-center-for-computational-psychiatry-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-07",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -565,7 +565,7 @@
     "location": "New York",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/clinical-research-coordinator-for-the-center-of-excellence-in-eating-and-weight-disorders-at-the-icahn-school-of-medicine-at-mount-sinai-ny/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -580,7 +580,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/11/19/behavioral-health-specialist-for-newport-healthcare-at-shingle-springs-ca/",
     "posted_date": "2026-11-19",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -599,20 +599,6 @@
     "active": false,
     "tags": [
       "Internship"
-    ],
-    "source": "indeed"
-  },
-  {
-    "id": "078ac091e75a496cd6cbaf569fb62e5632492c6c2de05e1902f6e2345c2f002f",
-    "title": "Remote Volunteer Engagement Marketing Intern at American Heart Association United States",
-    "company": "American Heart Association",
-    "location": "Remote",
-    "url": "https://jamaalafnasquare.com/job-library/job/remote-volunteer-engagement-marketing-intern-at-american-heart-association-united-states-TXQ3WGQyWGJnVFlONDA0bnkzS0c3SzdjNWc9PQ==?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-11-01",
-    "scraped_date": "2026-11-23",
-    "active": false,
-    "tags": [
-      "Full-Time"
     ],
     "source": "indeed"
   },
@@ -639,7 +625,7 @@
     "location": "New York City",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/Seaver_Clinical%20Research%20Coordinator%202026%20Job%20Description.pdf",
     "posted_date": "2026-11-23",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -671,7 +657,7 @@
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-11/BEATS_RA_Job_Description.pdf",
     "posted_date": "2026-11-25",
     "scraped_date": "2026-12-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Research"
@@ -685,7 +671,7 @@
     "location": "California",
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf",
     "posted_date": "2026-12-01",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -745,7 +731,7 @@
     "location": "California",
     "url": "https://psychologyjobsinternships.wordpress.com/2026/12/10/behavioral-health-case-manager-for-lake-county-ca/",
     "posted_date": "2026-12-10",
-    "scraped_date": "2026-12-30",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -803,8 +789,8 @@
     "company": "Wayne State University",
     "location": "Remote",
     "url": "https://www.jobleads.com/us/job/assessment-research-intern-at-university-of-michigan--united-states--ee2bb3a4dab89a2c5d52b92819b77184c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-12-30",
-    "scraped_date": "2026-12-30",
+    "posted_date": "2026-12-31",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
@@ -820,7 +806,7 @@
     "url": "https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Clinical%20Research%20Coordinator%20Position_Mount%20Sinai_2027.pdf",
     "posted_date": "2026-12-18",
     "scraped_date": "2026-12-30",
-    "active": true,
+    "active": false,
     "tags": [
       "Full-Time",
       "Research"
@@ -848,12 +834,45 @@
     "company": "MusiCares Foundation Inc.",
     "location": "Remote",
     "url": "https://www.jobleads.com/us/job/remote-music-wellness-research-intern-spring-2027--united-states--ecd061af59d639b23ab78e7d08d4e3b9c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "posted_date": "2026-12-30",
-    "scraped_date": "2026-12-30",
+    "posted_date": "2026-12-31",
+    "scraped_date": "2026-12-31",
     "active": true,
     "tags": [
       "Full-Time",
       "Research"
+    ],
+    "source": "indeed"
+  },
+  {
+    "id": "360456a0b9bb271142706aa2b300d403a92ed0d5e8b49dc134dcbcaece356f06",
+    "title": "AI & Behavioral Health Technology Internship",
+    "company": "Anxiety Experts",
+    "location": "Remote",
+    "url": "https://www.indeed.com/viewjob?jk=ff176565a7686aeb&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "posted_date": "2026-12-31",
+    "scraped_date": "2026-12-31",
+    "active": true,
+    "tags": [
+      "Internship",
+      "Clinical",
+      "Behavioral"
+    ],
+    "source": "indeed"
+  },
+  {
+    "id": "a9f3d5ec07a6ab174affe48e3b3cdad4778625feef2cb55af3dc375cecfaadae",
+    "title": "Clinical Counseling Internship - SUD & Mental Health",
+    "company": "Horizon Services, Inc",
+    "location": "California",
+    "url": "https://talents.vaia.com/companies/horizon-services-inc/clinical-counseling-internship-sud-mental-health-257275580/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "posted_date": "2026-12-31",
+    "scraped_date": "2026-12-31",
+    "active": true,
+    "tags": [
+      "Internship",
+      "Clinical",
+      "Counseling",
+      "Behavioral"
     ],
     "source": "indeed"
   }
