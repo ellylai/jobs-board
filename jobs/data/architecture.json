@@ -34,7 +34,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/o5N0zfwb",
     "posted_date": "",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time"
@@ -90,7 +90,7 @@
     "location": "Los Angeles, California",
     "url": "https://jobs.jobvite.com/nbbj/job/oaHQAfw1",
     "posted_date": "",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time"
@@ -230,34 +230,6 @@
     "source": "firms"
   },
   {
-    "id": "f60d2ec033bb68872971594c37a058d56c183b760e91c600a9c3c8f739cb963b",
-    "title": "Project Designer/Architect (Transit Architecture)",
-    "company": "HDR",
-    "location": "United States-New York-New York",
-    "url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=197573&tz=GMT%2B00%3A00&tzname=UTC",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-02",
-    "active": false,
-    "tags": [
-      "Full-Time"
-    ],
-    "source": "hdr"
-  },
-  {
-    "id": "2a7b1c36c19863cfe4db5df3dd9c85fc2708b871563618c427a189af29eabf26",
-    "title": "Summer Intern - Architecture",
-    "company": "SOM",
-    "location": "Los Angeles",
-    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Los-Angeles/Summer-Intern---Architecture_R-4194",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-04",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "firms"
-  },
-  {
     "id": "b0e4ed30c3c66a7e17d92562bc80c3045d5954985c9de90884ed629129a5b611",
     "title": "Job Captain - Health",
     "company": "HKS",
@@ -300,20 +272,6 @@
     "source": "firms"
   },
   {
-    "id": "769bcc3b92d7df54466e9d4e30d6dfce2b7cf7b14fdb13b02a30f511cd444e09",
-    "title": "Summer Intern - Structural Engineering",
-    "company": "SOM",
-    "location": "San Francisco",
-    "url": "https://som.wd5.myworkdayjobs.com/en-US/External/job/San-Francisco/Summer-Intern---Structural-Engineering_R-4205",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-11-04",
-    "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "firms"
-  },
-  {
     "id": "94b1a6249ea4c9eba6c107647933280657fed913a78cf5d7716b0a710e4a4bfd",
     "title": "Summer Intern - Landscape",
     "company": "SOM",
@@ -322,20 +280,6 @@
     "posted_date": "2026-11-28",
     "scraped_date": "2026-12-28",
     "active": false,
-    "tags": [
-      "Internship"
-    ],
-    "source": "firms"
-  },
-  {
-    "id": "478f4e8dfc7ab4f29e800fd3525c110f0874a66279375f3ab76a916db8c6d7e0",
-    "title": "Spring 2027 Internship",
-    "company": "Perkins&Will",
-    "location": "San Francisco, CA",
-    "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=36283506-3a16-4ffd-8b56-f84680531ef9",
-    "posted_date": "2026-11-02",
-    "scraped_date": "2026-12-31",
-    "active": true,
     "tags": [
       "Internship"
     ],
@@ -528,7 +472,7 @@
     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
     "posted_date": "2026-11-28",
     "scraped_date": "2026-12-31",
-    "active": true,
+    "active": false,
     "tags": [
       "Internship",
       "Revit"
@@ -542,7 +486,7 @@
     "location": "New York, New York, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008",
     "posted_date": "2026-11-29",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time",
@@ -571,7 +515,7 @@
     "location": "San Francisco, CA",
     "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa",
     "posted_date": "2026-12-11",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time"
@@ -629,7 +573,7 @@
     "location": "Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts",
     "url": "https://jobs.jobvite.com/nbbj/job/o4odBfw0",
     "posted_date": "",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Internship"
@@ -713,7 +657,7 @@
     "location": "Charlotte, North Carolina, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; Omaha, Nebraska, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Seattle, Washington, United States",
     "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5464345008",
     "posted_date": "2026-12-22",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time",
@@ -729,7 +673,7 @@
     "location": "New York, New York",
     "url": "https://jobs.jobvite.com/nbbj/job/oj4gBfwY",
     "posted_date": "",
-    "scraped_date": "2026-12-31",
+    "scraped_date": "2027-01-01",
     "active": true,
     "tags": [
       "Full-Time"
