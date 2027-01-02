@@ -1,6 +1,6 @@
 # Open Internships & Jobs for Architecture / Psychology
 
-_Last updated: 2027-01-01 16:28 UTC_
+_Last updated: 2027-01-02 15:02 UTC_
 
 <!-- intro:start -->
 Job board that scrapes the web for scrapable target websites to list currently open internship/full-time/research roles for the listed fields, ordered by time of posting with tags. Sources are in `jobs/README.md`. Refreshes automatically daily.
@@ -16,13 +16,14 @@ Every listing is auto-filtered on two axes:
 ## Open roles
 
 <details>
-<summary><strong>🏛️ Architecture</strong> — 7 open role(s)</summary>
+<summary><strong>🏛️ Architecture</strong> — 8 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
 | DLR Group | Telecommunications + Security Designer | Charlotte, North Carolina, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; Omaha, Nebraska, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Seattle, Washington, United States | Dec 22 | Full-Time, Revit, AutoCAD | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5464345008) |
 | Perkins&Will | Interior Designer I | San Francisco, CA | Dec 11 | Full-Time | [Apply](https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=9d818ce5-2836-4483-ae16-f13d8dd162fa) |
 | DLR Group | Interior Designer | New York, New York, United States | Nov 29 | Full-Time, Revit | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5492513008) |
+| CannonDesign | Interior Designer - Entry Level | Dallas, TX | Nov 28 | Internship, Revit | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) |
 | NBBJ | Interior Designer - Corporate Commercial and Healthcare Practice | New York, New York | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/o5N0zfwb) |
 | NBBJ | Interior Designer - Corporate, Commercial Practice | Los Angeles, California | --- | Full-Time | [Apply](https://jobs.jobvite.com/nbbj/job/oaHQAfw1) |
 | NBBJ | Summer Internship | Seattle, Washington New York, New York Los Angeles, California San Francisco, California Columbus, Ohio Portland, Oregon Boston, Massachusetts | --- | Internship | [Apply](https://jobs.jobvite.com/nbbj/job/o4odBfw0) |
@@ -31,12 +32,13 @@ Every listing is auto-filtered on two axes:
 </details>
 
 <details>
-<summary><strong>🧠 Psychology</strong> — 27 open role(s)</summary>
+<summary><strong>🧠 Psychology</strong> — 28 open role(s)</summary>
 
 | Company | Role | Location | Posted | Tags | Apply |
 | --- | --- | --- | --- | --- | --- |
-| 🆕 Wayne State University | Assessment Research Intern at University of Michigan | Remote | Jan 1 | Full-Time, Research | [Apply](https://www.jobleads.com/us/job/assessment-research-intern-at-university-of-michigan--united-states--ee2bb3a4dab89a2c5d52b92819b77184c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| 🆕 Horizon Services, Inc | Clinical Counseling Internship - SUD & Mental Health | California | Jan 1 | Internship, Clinical, Counseling, Behavioral | [Apply](https://talents.vaia.com/companies/horizon-services-inc/clinical-counseling-internship-sud-mental-health-257275580/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 Wayne State University | Assessment Research Intern at University of Michigan | Remote | Jan 2 | Full-Time, Research | [Apply](https://www.jobleads.com/us/job/assessment-research-intern-at-university-of-michigan--united-states--ee2bb3a4dab89a2c5d52b92819b77184c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| 🆕 Horizon Services, Inc | Clinical Counseling Internship - SUD & Mental Health | California | Jan 2 | Internship, Clinical, Counseling, Behavioral | [Apply](https://talents.vaia.com/companies/horizon-services-inc/clinical-counseling-internship-sud-mental-health-257275580/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Careme Health | Psychology Intern: Drive Impact, Build Connections, Transform Lives! | Remote | Dec 31 | Internship | [Apply](https://us.trabajo.org/job-28646-70b729e7611238777d02dea727f5bc21?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | the Icahn School of Medicine at Mount Sinai | Clinical Research Coordinator in the Berner Lab | New York City | Dec 18 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Clinical%20Research%20Coordinator%20Position_Mount%20Sinai_2027.pdf) |
 | Lake County (CA) | Behavioral Health Case Manager | California | Dec 10 | Full-Time, Clinical, Social | [Apply](https://psychologyjobsinternships.wordpress.com/2026/12/10/behavioral-health-case-manager-for-lake-county-ca/) |
 | Stanford University | Social Science Research Coordinator in the Stanford Neurodevelopment, Affect, and Psychopathology (SNAP) Laboratory | California | Dec 1 | Full-Time, Research | [Apply](https://undergrad.psychology.fas.harvard.edu/sites/g/files/omnuum9616/files/2026-12/Social%20Science%20Research%20Coordinator%20in%20the%20Stanford%20Neurodevelopment.pdf) |
